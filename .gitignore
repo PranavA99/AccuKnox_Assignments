@@ -2,3 +2,5 @@
 .env
 *.db*
 *.csv
+*.docx
+*images
